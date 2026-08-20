@@ -27,13 +27,12 @@ This project presents an end-to-end data analysis of a retail pizza restaurant c
 ## 📁 Repository Structure
 
 
----
-
-## 📂 Presentation Deck Preview
-📄 **[Click here to view or download the Executive Presentation (PDF)](./Pizza_Sales_Data_Analysis.pdf)**
+## 📂 Executive Presentation Deck
+📄 **[View Executive Presentation Deck (PDF)](./Pizza%20Sales%20Data%20Analysis.pdf)**
 
 ---
 
 ## 👨‍💻 Author
 - **Name:** Kaif Sayyed
 - **Role:** Business Analyst / Data Analyst
+- **Project Focus:** SQL Analytics, Business Intelligence & Data-Driven Decision Making
