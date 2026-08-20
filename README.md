@@ -1,2 +1,39 @@
-# Pizza-sales-SQL-Analytics-
-End-to-End Pizza Sales Data Analysis using SQL (MySQL) to extract actionable business insights on revenue performance, ordering patterns, customer demand, and product ranking. Includes interactive queries and a professional executive deck.
+# 🍕 Pizza Sales Data Analysis using SQL
+
+## 📌 Project Overview
+This project presents an end-to-end data analysis of a retail pizza restaurant chain using **SQL (MySQL)**. By analyzing transactional data across orders, pizza categories, sizing, and pricing, this project translates raw database records into strategic business insights regarding revenue drivers, peak operational hours, customer preferences, and product rankings.
+
+---
+
+## 🛠️ Tech Stack & SQL Concepts
+- **Database Management System:** MySQL / SQL
+- **SQL Techniques Applied:**
+  - **Data Aggregation & Filtering:** `COUNT()`, `SUM()`, `AVG()`, `ROUND()`, `GROUP BY`, `ORDER BY`, `LIMIT`
+  - **Multi-Table Relational Joins:** `JOIN` across `orders`, `order_details`, `pizzas`, and `pizza_types`
+  - **Advanced Analytics:** Subqueries, CTEs, and Window Functions (`RANK() OVER(PARTITION BY ...)` and `SUM() OVER(ORDER BY ...)`)
+  - **Temporal Analysis:** `HOUR()`, Date/Time aggregation
+
+---
+
+## 📊 Key Analytical Objectives
+1. **Sales Performance:** Calculate total order volume, overall revenue, and cumulative revenue over time.
+2. **Product Insights:** Identify highest-priced items, top 5 most ordered pizza types, and top revenue generators.
+3. **Operational Planning:** Analyze hourly order distributions to identify peak dining hours and assist in staffing/inventory planning.
+4. **Category Breakdown:** Evaluate quantity distribution and revenue contribution across pizza categories.
+5. **Advanced Ranking:** Rank the top 3 revenue-generating pizzas within each individual category.
+
+---
+
+## 📁 Repository Structure
+
+
+---
+
+## 📂 Presentation Deck Preview
+📄 **[Click here to view or download the Executive Presentation (PDF)](./Pizza_Sales_Data_Analysis.pdf)**
+
+---
+
+## 👨‍💻 Author
+- **Name:** Kaif Sayyed
+- **Role:** Business Analyst / Data Analyst
